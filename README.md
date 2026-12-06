@@ -24,6 +24,16 @@
 
 ![预订表单](docs/screenshots/booking.jpg)
 
+### 更多运行界面
+
+**预订表单与服务选项**
+
+![预订表单与服务选项](docs/screenshots/booking-form.jpg)
+
+**手机端首页**
+
+![手机端首页](docs/screenshots/mobile-home.jpg)
+
 ## 本地运行
 
 ~~~powershell
