@@ -6,7 +6,7 @@
   <meta name="description" content="云栖山舍位于莫干山北麓，六间山居客房、一间四季餐厅与一条通往竹林的步道，等你来住。">
   <title>云栖山舍｜莫干山山居度假民宿</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/images/hero-lake.jpg">
+  <link rel="preload" as="image" href="assets/images/hero-lodge.webp">
   <link rel="stylesheet" href="assets/css/styles.css">
   <style>
     /* 首页内部样式：分别校准三张轮播图的视觉中心 */
@@ -16,7 +16,7 @@
     #philosophy { scroll-margin-top: 86px; }
   </style>
 </head>
-<body>
+<body class="retreat-home">
   <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="site-header" data-header>
     <div class="header-inner">
@@ -31,26 +31,26 @@
     <section class="hero" aria-label="云栖山舍山居视觉">
       <div class="hero__slides" aria-hidden="true">
         <div class="hero__slide hero__slide--lake is-active">
-          <img src="assets/images/hero-lake.jpg" alt="" fetchpriority="high">
+          <img src="assets/images/hero-lodge.webp" alt="" fetchpriority="high">
         </div>
         <div class="hero__slide hero__slide--ridge">
-          <img src="assets/images/hero-ridge.jpg" alt="">
+          <img src="assets/images/hero-ridge.webp" alt="">
         </div>
         <div class="hero__slide hero__slide--cabin">
-          <img src="assets/images/hero-cabin.jpg" alt="">
+          <img src="assets/images/hero-cabin.webp" alt="">
         </div>
       </div>
       <div class="hero__veil"></div>
       <div class="wrap hero__content">
-        <p class="hero__kicker">Moganshan · Zhejiang · Since 2018</p>
-        <h1 class="hero__title">在山雾散去之前，<br>住进一片<em>安静</em>。</h1>
-        <p class="hero__desc">云栖山舍，藏在莫干山北麓的六间山居。推窗是竹海，低头是溪谷，餐桌上是刚刚从地里摘下的四季。</p>
+        <p class="hero__kicker">浙江莫干山 · 云栖山舍</p>
+        <h1 class="hero__title">住进莫干山的<br><em>竹林山舍</em></h1>
+        <p class="hero__desc">先选一间合适的客房，了解餐桌、竹林体验与入住安排。</p>
         <div class="hero__actions">
-          <a class="btn btn--light" href="booking.html">预订一段山居时光 <span class="btn__arrow" aria-hidden="true">→</span></a>
-          <a class="btn btn--light" href="rooms.html">探索六间客房 <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--light" href="booking.html">查看客房与日期 <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--light" href="rooms.html">浏览房型 <span class="btn__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
-      <form class="quick-book" action="booking.html" method="get" aria-label="快捷查询空房">
+      <form class="quick-book" action="booking.html" method="get" aria-label="快速选择入住日期">
         <div class="quick-book__field">
           <label class="quick-book__label" for="arrive">入住日期</label>
           <input type="date" id="arrive" name="checkin" required>
@@ -68,15 +68,13 @@
             <option value="4">4 位</option>
           </select>
         </div>
-        <button class="quick-book__submit" type="submit">查询空房 →</button>
+        <button class="quick-book__submit" type="submit">查看入住方案 →</button>
       </form>
       <div class="hero__dots" role="group" aria-label="切换首页图片">
         <button class="hero__dot is-active" type="button" data-slide="0" aria-label="查看第 1 张图片" aria-pressed="true"></button>
         <button class="hero__dot" type="button" data-slide="1" aria-label="查看第 2 张图片" aria-pressed="false"></button>
         <button class="hero__dot" type="button" data-slide="2" aria-label="查看第 3 张图片" aria-pressed="false"></button>
       </div>
-      <p class="hero__side">30.6°N · 119.8°E<br>北纬三十度的山居</p>
-      <a class="hero__scroll" href="#philosophy">向下探索</a>
     </section>
     <!-- 山居哲学 -->
     <section class="section" id="philosophy">
@@ -122,7 +120,7 @@
         <div class="story">
           <div class="story__media reveal">
             <div class="media">
-              <img src="assets/images/story-forest.jpg" alt="雾气穿过莫干山北麓的杉木林，一条小径伸向山林深处" loading="lazy">
+              <img src="assets/images/story-forest.webp" alt="雾气穿过莫干山北麓的杉木林，一条小径伸向山林深处" loading="lazy">
             </div>
             <p class="story__caption">北麓 · 竹林步道 / 摄影于雨后</p>
             <div class="story__float">
@@ -152,7 +150,7 @@
         <div class="stay-grid stay-grid--offset">
           <article class="stay-card reveal">
             <a class="stay-card__media media" href="booking.html?room=cloud" aria-label="预订云间山景大床房">
-              <img src="assets/images/stay-cloud.jpg" alt="云间山景大床房，深色木饰面与庭院落地窗" loading="lazy">
+              <img src="assets/images/stay-cloud.webp" alt="云间山景大床房，深色木饰面与庭院落地窗" loading="lazy">
               <span class="stay-card__badge">山景</span>
             </a>
             <div class="stay-card__body">
@@ -170,7 +168,7 @@
           </article>
           <article class="stay-card reveal reveal-delay-1">
             <a class="stay-card__media media" href="booking.html?room=bamboo" aria-label="预订听竹庭院大床房">
-              <img src="assets/images/stay-bamboo.jpg" alt="听竹庭院大床房，休息区与庭院落地窗" loading="lazy">
+              <img src="assets/images/stay-bamboo.webp" alt="听竹庭院大床房，休息区与庭院落地窗" loading="lazy">
               <span class="stay-card__badge">庭院</span>
             </a>
             <div class="stay-card__body">
@@ -188,7 +186,7 @@
           </article>
           <article class="stay-card reveal reveal-delay-2">
             <a class="stay-card__media media" href="booking.html?room=terrace" aria-label="预订望星露台套房">
-              <img src="assets/images/stay-terrace.jpg" alt="望星露台套房外的山景露台与日光躺椅" loading="lazy">
+              <img src="assets/images/stay-terrace.webp" alt="望星露台套房外的山景露台与日光躺椅" loading="lazy">
               <span class="stay-card__badge">露台</span>
             </a>
             <div class="stay-card__body">
@@ -213,7 +211,7 @@
     <!-- 山间体验 -->
     <section class="feature-split">
       <div class="feature-split__media reveal">
-        <img src="assets/images/exp-hike.jpg" alt="两位徒步者沿着山脊走向云雾深处" loading="lazy">
+        <img src="assets/images/exp-hike.webp" alt="两位徒步者沿着山脊走向云雾深处" loading="lazy">
       </div>
       <div class="feature-split__body reveal">
         <p class="eyebrow eyebrow--light">Experience / 山间一日</p>
@@ -259,7 +257,7 @@
     <!-- 底部 CTA -->
     <section class="cta-band">
       <div class="cta-band__bg">
-        <img src="assets/images/hero-ridge.jpg" alt="" loading="lazy">
+        <img src="assets/images/hero-ridge.webp" alt="" loading="lazy">
       </div>
       <div class="wrap cta-band__inner reveal">
         <p class="eyebrow eyebrow--light">Your Stay Awaits</p>

@@ -206,13 +206,13 @@
         var code = "YQ" + toISO(new Date()).replace(/-/g, "").slice(2) + String(Math.floor(Math.random() * 9000) + 1000);
 
         document.getElementById("bookingCode").textContent = code;
-        document.getElementById("modalSummary").textContent = formatDate(checkin.value) + " — " + formatDate(checkout.value) + " · " + room.name + " · " + nights + " 晚，预估 ¥" + total.toLocaleString("zh-CN") + "。我们会在两小时内与你电话确认。";
+        document.getElementById("modalSummary").textContent = formatDate(checkin.value) + " — " + formatDate(checkout.value) + " · " + room.name + " · " + nights + " 晚，预估 ¥" + total.toLocaleString("zh-CN") + "。这是演示价格。";
         modal.classList.add("is-open");
         modal.setAttribute("aria-hidden", "false");
         document.body.classList.add("no-scroll");
         modalClose.focus();
         formStatus.classList.add("is-success");
-        formStatus.textContent = "预订申请已提交";
+        formStatus.textContent = "入住方案已生成";
       });
 
       function closeModal() {

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="云栖山舍在线预订：选择入住日期、房型与山居加享，实时查看预估价格并提交预订申请。">
+  <meta name="description" content="云栖山舍在线预订：选择入住日期、房型与山居加享，实时查看预估价格并生成入住方案。">
   <title>在线预订｜云栖山舍</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -48,12 +48,12 @@
   <main id="main">
     <section class="page-hero page-hero--short">
       <div class="page-hero__bg">
-        <img src="assets/images/stay-terrace.jpg" alt="" fetchpriority="high">
+        <img src="assets/images/stay-terrace.webp" alt="" fetchpriority="high">
       </div>
       <div class="wrap page-hero__inner">
         <p class="page-hero__crumb"><a href="index.html">首页</a><span>/</span><span>预订</span></p>
         <h1 class="page-hero__title">把日子，<br>安放在<em>山里</em>。</h1>
-        <p class="page-hero__desc">选一个日期，挑一间房，把接下来的两天交给山。提交后，我们会在两小时内与你确认。</p>
+        <p class="page-hero__desc">选择日期、房型和加享项目，并查看预估价格。此表单用于演示。</p>
       </div>
       <span class="page-hero__line" aria-hidden="true"></span>
       <span class="page-hero__num">05 <span>/ 06</span></span>
@@ -153,10 +153,10 @@
               </label>
               <p class="field__error" id="agreeError">请先阅读并同意预订须知</p>
               <div class="form-actions">
-                <button class="btn btn--solid" type="submit">提交预订申请 <span class="btn__arrow" aria-hidden="true">→</span></button>
+                <button class="btn btn--solid" type="submit">生成入住方案 <span class="btn__arrow" aria-hidden="true">→</span></button>
                 <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
               </div>
-              <p class="form-note" id="bookingNotes">预订说明：本页面为课程设计作品，提交后不会产生真实扣款，也不会向服务器发送个人信息。实际预订请致电 0572 - 888 6688。入住时间 15:00 以后，退房时间 12:00 以前；房价含双人早餐与山居体验活动。</p>
+              <p class="form-note" id="bookingNotes">预订说明：本页面为课程设计作品，提交只生成本地预览，不会产生真实扣款或向服务器发送个人信息。入住时间 15:00 以后，退房时间 12:00 以前；房价含双人早餐与山居体验活动。</p>
             </div>
           </form>
           <aside class="summary-card" aria-label="预订价格预览" aria-live="polite">
@@ -202,9 +202,9 @@
   <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle" aria-hidden="true">
     <div class="modal__panel">
       <div class="modal__icon" aria-hidden="true">✓</div>
-      <h2 id="successTitle">山居已为你留好</h2>
-      <p id="modalSummary">我们会在两小时内与你电话确认。</p>
-      <p class="modal__code">预订编号 <strong id="bookingCode">YQ000000</strong></p>
+      <h2 id="successTitle">入住方案已生成</h2>
+      <p id="modalSummary">请核对日期、房型和预估价格。</p>
+      <p class="modal__code">演示编号 <strong id="bookingCode">YQ000000</strong></p>
       <button class="btn btn--solid modal__close" type="button" id="modalClose">知道了</button>
     </div>
   </div>

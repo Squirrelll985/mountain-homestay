@@ -3565,3 +3565,44 @@ ol {
     transform: none;
   }
 }
+
+/* Mountain lodge entrance and booking */
+.retreat-home .hero {
+  display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr);
+  grid-template-rows: minmax(480px,auto) auto; grid-template-areas: "copy photos" "booking booking";
+  min-height: 0; width: min(1370px, calc(100% - 64px)); margin: 95px auto 0;
+  padding: 0; align-items: stretch; overflow: hidden; border: 1px solid #d0c6b0;
+  border-radius: 7px; background: #f6efe0; color: #263a31;
+}
+.retreat-home .hero__slides { margin: 0; grid-area: photos; position: relative; min-width: 0; min-height: 100%; }
+.retreat-home .hero__slide img { filter: none; transform: none; animation: none; }
+.retreat-home .hero__slide { transform: none; }
+.retreat-home .hero__veil { display: none; }
+.retreat-home .hero__content {
+  grid-area: copy; align-self: center; width: auto; min-width: 0; max-width: none;
+  padding: clamp(22px,4.7vw,65px); animation: none;
+}
+.retreat-home .hero__kicker { color: #586354; font-size: 12px; letter-spacing: .09em; margin-bottom: 16px; }
+.retreat-home .hero__title { color: #293d33; font-size: clamp(36px, 4.4vw, 70px); font-weight: 650; line-height: 1.15; letter-spacing: -.05em; text-shadow: none; }
+.retreat-home .hero__title em { color: #705130; }
+.retreat-home .hero__desc { margin-top: 19px; color: #4e5d51; line-height: 1.7; }
+.retreat-home .hero__actions { margin-top: 23px; gap: 9px; }
+.retreat-home .hero__actions .btn--light { background: #274637; border: 1px solid #274637; color: #fff8e9; min-height: 44px; border-radius: 4px; }
+.retreat-home .hero__actions .btn--light + .btn--light { color: #284333; border-color: #a1ac94; background: transparent; }
+.retreat-home .quick-book { grid-area: booking; position: static; transform: none; width: auto; margin: 0; min-height: 80px; border-top: 1px solid #d0c6b0; box-shadow: none; background: #fffaf0; }
+.retreat-home .quick-book__field { padding: 13px 18px; }
+.retreat-home .quick-book__submit { border-radius: 4px; min-height: 44px; }
+.retreat-home .hero__dots { grid-area: photos; position: static; align-self: end; justify-self: end; z-index: 3; margin: 0 17px 13px 0; transform: none; background: #192c23b0; padding: 6px 10px; border-radius: 4px; }
+.film__frame .forest-photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.retreat-home .hero :is(a,button,input,select):focus-visible { outline: 2px solid #6a853a; outline-offset: 2px; }
+@media(max-width: 780px) {
+  .retreat-home .hero { width: min(94%, 640px); margin-top: 76px; grid-template: "copy" auto "photos" auto "booking" auto / minmax(0,1fr); }
+  .retreat-home .hero__slides { aspect-ratio: 1.7; }
+  .retreat-home .hero__content { padding: 22px; }
+  .retreat-home .hero__title br { display: none; }
+  .retreat-home .hero__desc { margin-top: 12px; }
+  .retreat-home .hero__actions { margin-top: 13px; }
+  .retreat-home .quick-book { grid-template-columns: repeat(2,minmax(0,1fr)); padding: 8px; }
+  .retreat-home .quick-book__field { padding: 8px; }
+  .retreat-home .quick-book__submit { margin: 4px; padding: 0 8px; }
+}

@@ -4,35 +4,47 @@
 
 ## 系统截图
 
-**民宿首页**
+**竹林山舍首页**
 
-![民宿首页](docs/screenshots/home.jpg)
+从首屏查看山舍环境，选择入住日期或浏览房型。
 
-**客房页面**
+![竹林山舍首页](docs/screenshots/workspace-home.webp)
 
-![客房页面](docs/screenshots/rooms.jpg)
+**客房与房型筛选**
 
-**餐桌页面**
+按山景、庭院、亲子与露台房型缩小范围。
 
-![餐桌页面](docs/screenshots/dining.jpg)
+![客房与房型筛选](docs/screenshots/workspace-rooms.webp)
 
-**体验页面**
+**四季餐桌**
 
-![体验页面](docs/screenshots/experiences.jpg)
+浏览餐厅和菜品展示。
 
-**预订表单**
+![四季餐桌](docs/screenshots/workspace-dining.webp)
 
-![预订表单](docs/screenshots/booking.jpg)
+**竹林与山居体验**
 
-### 更多运行界面
+查看徒步、陶艺与其他体验项目。
 
-**预订表单与服务选项**
+![竹林与山居体验](docs/screenshots/workspace-experience.webp)
 
-![预订表单与服务选项](docs/screenshots/booking-form.jpg)
+**入住日期与实时估价**
 
-**手机端首页**
+选择日期和房型，按晚数计算预估费用。
 
-![手机端首页](docs/screenshots/mobile-home.jpg)
+![入住日期与实时估价](docs/screenshots/workspace-booking.webp)
+
+**入住方案预览**
+
+提交表单在本地生成演示方案，显示日期与费用。
+
+![入住方案预览](docs/screenshots/workspace-estimate.webp)
+
+**手机端山舍首页**
+
+在手机端切换图片、查看房型并选择日期。
+
+![手机端山舍首页](docs/screenshots/workspace-mobile.webp)
 
 ## 本地运行
 
@@ -46,4 +58,4 @@ python -m http.server 8765 --bind 127.0.0.1
 
 ## 素材
 
-本仓库提供网页、样式和交互代码。照片、宣传视频和原联系方式已从教学版移除，使用时将自有素材放到 assets/images 和 assets/video，并按页面引用修改文件名。
+竹林山舍、客房、餐饮与体验照片是本项目使用的生成式演示配图。预订表单生成本地估价。
